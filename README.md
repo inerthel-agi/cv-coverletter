@@ -1,5 +1,7 @@
 # cv-ats-us
 
+> The [license](LICENSE) prohibits using Claude, including Claude Code, on this repository’s content. References to Claude describe compatibility only.
+
 ![cv-coverletter](assets/readme-banner.png)
 
 Turns a candidate's real evidence and verifiable research on a company (startup, SME, mid-size,
